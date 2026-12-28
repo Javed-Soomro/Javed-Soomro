@@ -1,4 +1,4 @@
-![Javed Ali - Profile Banner](./profile-banner.png)
+![Javed Ali - Profile Banner](./profile-banner.png.png)
 
 # 👋 Hi there, I'm Javed Ali
 
