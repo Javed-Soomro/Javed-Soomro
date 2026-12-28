@@ -106,3 +106,13 @@ I'm continuously working on improving my technical knowledge, problem-solving ab
 ---
 
 ⭐ **Always learning, building, and growing in the world of technology.**
+
+
+
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Javed-Soomro&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Javed-Soomro\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Javed-Soomro&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Javed-Soomro\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+
