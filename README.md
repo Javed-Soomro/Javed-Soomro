@@ -116,11 +116,3 @@ I'm continuously working on improving my technical knowledge, problem-solving ab
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Javed-Soomro&theme=tokyonight)
 
-## 💻 Most Used Languages
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Javed-Soomro&layout=compact&theme=tokyonight)
-
-## 💻 Most Used Languages
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Javed-Soomro&layout=compact&theme=tokyonight" />
-
