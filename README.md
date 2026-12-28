@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="profile-banner.png" width="100%" alt="Javed Ali - Profile Banner">
-</p>
+![Javed Ali - Profile Banner](./profile-banner.png)
 
 # 👋 Hi there, I'm Javed Ali
 
