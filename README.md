@@ -99,11 +99,11 @@ I'm continuously working on improving my technical knowledge, problem-solving ab
 - 💻 **Banking System** – Console-based banking application using C++.
 - 🐍 **Salary Management System** – A
 
-
 ## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://github.com/Javed-Soomro](https://github.com/Javed-Soomro)" target="\_blank">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://www.linkedin.com/in/javed-ali-66234037b/](https://www.linkedin.com/in/javed-ali-66234037b/)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="mailto\:YOUR_EMAIL\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail"/>   \</a> \</p>
+\<p align="left">   \<a href="[https://github.com/Javed-Soomro](https://github.com/Javed-Soomro)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">   \</a>   \<a href="[https://www.linkedin.com/in/javed-ali-66234037b/](https://www.linkedin.com/in/javed-ali-66234037b/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn">   \</a>   \<a href="mailto\:YOUR_EMAIL\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail">   \</a> \</p>
 
 ---
 
 ⭐ **Always learning, building, and growing in the world of technology.**
+
