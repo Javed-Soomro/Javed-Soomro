@@ -119,3 +119,8 @@ I'm continuously working on improving my technical knowledge, problem-solving ab
 ## 💻 Most Used Languages
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Javed-Soomro&layout=compact&theme=tokyonight)
+
+## 💻 Most Used Languages
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Javed-Soomro&layout=compact&theme=tokyonight" />
+
