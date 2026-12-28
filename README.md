@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="profile-banner.png" width="100%" alt="Javed Ali - Profile Banner">
+</p>
+
 # 👋 Hi there, I'm Javed Ali
 
 ### 🎓 BS Computer Science Student | Sukkur IBA University, Kandhkot Campus
