@@ -1,114 +1,154 @@
-&#x20;\<div align="center">
 
-# Hi there, I'm Javed Ali 👋
+<div align="center">
 
-\<a href="[https://readme-typing-svg.demolab.com](https://readme-typing-svg.demolab.com)">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Python+%26+Java+Developer;AI+%26+Machine+Learning+Enthusiast;Data+Science+Learner;Cybersecurity+Enthusiast](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Computer+Science+Student;Python+%26+Java+Developer;AI+%26+Machine+Learning+Enthusiast;Data+Science+Learner;Cybersecurity+Enthusiast)" alt="Typing SVG" /> \</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Javed%20Ali&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
 
-\
+# 👋 Hi there, I'm Javed Ali
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Computer+Science+Student;Python+%26+Java+Developer;AI+%26+Machine+Learning+Enthusiast;Data+Science+Learner;Cybersecurity+Enthusiast;Always+Learning+Something+New" alt="Typing SVG" />
 
-\</div>
+🏅 **SEEF Scholarship Holder**
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science student passionate about technology, programming, and solving real-world problems.
+<div align="center">
 
-\<img align="right" alt="Coding" width="300" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1800&color=00C9A7&center=true&vCenter=true&width=850&height=150&lines=I'm+a+Computer+Science+student+passionate+about+technology.;I+enjoy+turning+ideas+into+practical+projects.;I'm+building+my+skills+in+programming+and+software+development.;I'm+exploring+Artificial+Intelligence+and+Machine+Learning.;I'm+interested+in+Data+Science+and+Cybersecurity.;I'm+always+learning%2C+experimenting%2C+and+growing." alt="About Me Animation" />
+
+</div>
+
+<img align="right" alt="Coding Animation" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
 - 🎓 Pursuing a Bachelor's degree in Computer Science at Sukkur IBA University.
-- 💻 Working with Python, Java, C++, and modern web technologies.
+- 🏅 SEEF Scholarship Holder.
+- 💻 Interested in programming and software development.
 - 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 📊 Interested in Data Science and data-driven solutions.
-- 🔐 Learning Cybersecurity through the Google Cybersecurity Professional Certificate on Coursera.
-- 🚀 Building practical projects and continuously improving my technical skills.
-- 🤝 Open to learning, collaboration, and new opportunities.
+- 📊 Learning Data Science and predictive analytics.
+- 🔐 Interested in Cybersecurity and Network Security.
+- 📚 Currently enrolled in Google Cybersecurity Professional Certificate on Coursera.
+- 🚀 Focused on practical learning and real-world projects.
 
-### ✨ What I'm focused on
-
-\<div align="center">
-
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=F7B93E&center=true&vCenter=true&width=650&lines=Learning+and+building+with+Python;Exploring+AI+%26+Machine+Learning;Developing+real-world+projects;Strengthening+Cybersecurity+skills;Growing+as+a+Computer+Science+student](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=18\&pause=1200\&color=F7B93E\&center=true\&vCenter=true\&width=650\&lines=Learning+and+building+with+Python;Exploring+AI+%26+Machine+Learning;Developing+real-world+projects;Strengthening+Cybersecurity+skills;Growing+as+a+Computer+Science+student)" alt="Focus Areas" />
-
-\</div>
+<br clear="both"/>
 
 ---
 
-## 🛠️ Tech Stack
+## 🔄 What I'm Exploring
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1300&color=F7B93E&center=true&vCenter=true&width=750&lines=Artificial+Intelligence;Machine+Learning;Data+Science;Cybersecurity;Ethical+Hacking;Network+Security;Web+Development" alt="Interests Animation" />
+
+</div>
+
+---
+
+## 🛠️ Technical Skills & Tech Stack
 
 ### 💻 Programming Languages
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,python,java,html,css,js](https://skillicons.dev/icons?i=c,cpp,python,java,html,css,js)" />
-\</p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,html,css,js" />
+</p>
 
 ### 📊 Data Science & Machine Learning
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=numpy,pandas,sklearn,matplotlib](https://skillicons.dev/icons?i=numpy,pandas,sklearn,matplotlib)" />
-\</p>
+<p align="left">
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
+</p>
+
+### 🌐 Web Development
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,express" />
+</p>
 
 ### 🗄️ Databases
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb](https://skillicons.dev/icons?i=mysql,mongodb)" />
-\</p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+</p>
 
 ### ⚙️ Tools & Technologies
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,nodejs,express](https://skillicons.dev/icons?i=git,github,vscode,nodejs,express)" />
-\</p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" />
+</p>
 
-### 🔄 Skills in Focus
+---
 
-\<div align="center">
+## 🌱 Currently Learning
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=900&color=00C9A7&center=true&vCenter=true&width=700&lines=Python+%7C+C+%7C+C%2B%2B+%7C+Java;HTML+%7C+CSS+%7C+JavaScript;MySQL+%7C+MongoDB;NumPy+%7C+Pandas+%7C+Scikit-learn;Machine+Learning+%7C+Data+Science](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=18\&pause=900\&color=00C9A7\&center=true\&vCenter=true\&width=700\&lines=Python+%7C+C+%7C+C%2B%2B+%7C+Java;HTML+%7C+CSS+%7C+JavaScript;MySQL+%7C+MongoDB;NumPy+%7C+Pandas+%7C+Scikit-learn;Machine+Learning+%7C+Data+Science)" alt="Skills Animation" />
+<div align="center">
 
-\</div>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1500&color=9D7CFF&center=true&vCenter=true&width=750&lines=Google+Cybersecurity+Professional+Certificate;Machine+Learning+with+Python;Web+Application+Development;Cybersecurity+Fundamentals;Improving+Problem+Solving+Skills" alt="Currently Learning Animation" />
+
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project                      | Description                                                                            |
-| ---------------------------- | -------------------------------------------------------------------------------------- |
-| 🩸 BloodCare                 | Blood donation and request management application using Node.js, Express, and MongoDB. |
-| 🤖 Machine Learning Projects | Classification projects using Decision Trees, Naive Bayes, and Scikit-learn.           |
-| 🏦 Banking Management System | Console-based banking management application developed using C++.                      |
-| 💰 Salary Management System  | Python project for managing salary-related information.                                |
-| 🌐 Personal Portfolio        | Professional portfolio showcasing my skills, projects, and learning journey.           |
+| Project | Description | Technologies |
+|---|---|---|
+| 🩸 **BloodCare** | Blood donation and blood request management application. | Node.js, Express, MongoDB |
+| 🤖 **Machine Learning Projects** | Classification and prediction projects using different ML algorithms. | Python, Scikit-learn |
+| 🏦 **Banking Management System** | Console-based banking management application. | C++ |
+| 💰 **Salary Management System** | Application for managing salary-related information. | Python |
+| 🌐 **Personal Portfolio** | Personal website showcasing skills, projects, and learning journey. | HTML, CSS, JavaScript |
 
-Explore more projects on my [GitHub profile](https://github.com/Javed-Soomro).
-
----
-
-## 🎓 Education & Certifications
-
-- **Bachelor of Science in Computer Science** — Sukkur IBA University.
-- **Google Cybersecurity Professional Certificate** — Currently enrolled through Coursera.
+[Explore my repositories →](https://github.com/Javed-Soomro?tab=repositories)
 
 ---
 
-## 📫 Connect With Me
+## 🎓 Education & Achievements
 
-\<p align="left">
-&#x20; \<a href="[https://github.com/Javed-Soomro](https://github.com/Javed-Soomro)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/javed-ali-66234037b/](https://www.linkedin.com/in/javed-ali-66234037b/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+- 🎓 **Bachelor of Science in Computer Science** — Sukkur IBA University.
+- 🏅 **SEEF Scholarship Holder.**
+- 📚 **Google Cybersecurity Professional Certificate** — Currently enrolled on Coursera.
 
 ---
 
-\<div align="center">
+## 📊 GitHub Statistics
 
-⭐ **Thanks for visiting my profile!**
+<div align="center">
 
-*Keep learning, keep building, and keep growing.* 🚀
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Javed-Soomro&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-\</div>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Javed-Soomro&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img src="https://streak-stats.demolab.com?user=Javed-Soomro&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/Javed-Soomro">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/javed-ali-66234037b/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=650&lines=Thanks+for+visiting+my+profile!;Keep+Learning.;Keep+Building.;Keep+Growing." alt="Closing Animation" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
+
+</div>
