@@ -1,120 +1,114 @@
-![Javed Ali - Profile Banner](./profile-banner.png.png)
+&#x20;\<div align="center">
 
-# 👋 Hi there, I'm Javed Ali
+# Hi there, I'm Javed Ali 👋
 
-### 🎓 BS Computer Science Student | Sukkur IBA University, Kandhkot Campus
-🏅 **SEEF Scholarship Holder**
+\<a href="[https://readme-typing-svg.demolab.com](https://readme-typing-svg.demolab.com)">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Python+%26+Java+Developer;AI+%26+Machine+Learning+Enthusiast;Data+Science+Learner;Cybersecurity+Enthusiast](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Computer+Science+Student;Python+%26+Java+Developer;AI+%26+Machine+Learning+Enthusiast;Data+Science+Learner;Cybersecurity+Enthusiast)" alt="Typing SVG" /> \</a>
 
-I'm a Computer Science undergraduate passionate about programming, technology, and software development. I enjoy exploring different areas of Computer Science, learning new technologies, and building practical projects.
+\
 
-I'm continuously working on improving my technical knowledge, problem-solving abilities, and development skills through academic learning and hands-on experience.
+
+\</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Pursuing BS Computer Science (5th Semester).
-- 🏅 SEEF Scholarship Holder.
-- 💻 Interested in Software Engineering and Application Development.
-- 🤖 Exploring Artificial Intelligence, Machine Learning, and Data Science.
-- 🔐 Interested in Ethical Hacking, Cybersecurity, and Network Security.
-- 📚 Currently enrolled in Google Cybersecurity Professional Certificate on Coursera.
-- 🚀 Focused on practical learning, problem-solving, and real-world projects.
+I'm a Computer Science student passionate about technology, programming, and solving real-world problems.
+
+\<img align="right" alt="Coding" width="300" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)">
+
+- 🎓 Pursuing a Bachelor's degree in Computer Science at Sukkur IBA University.
+- 💻 Working with Python, Java, C++, and modern web technologies.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 📊 Interested in Data Science and data-driven solutions.
+- 🔐 Learning Cybersecurity through the Google Cybersecurity Professional Certificate on Coursera.
+- 🚀 Building practical projects and continuously improving my technical skills.
+- 🤝 Open to learning, collaboration, and new opportunities.
+
+### ✨ What I'm focused on
+
+\<div align="center">
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=F7B93E&center=true&vCenter=true&width=650&lines=Learning+and+building+with+Python;Exploring+AI+%26+Machine+Learning;Developing+real-world+projects;Strengthening+Cybersecurity+skills;Growing+as+a+Computer+Science+student](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=18\&pause=1200\&color=F7B93E\&center=true\&vCenter=true\&width=650\&lines=Learning+and+building+with+Python;Exploring+AI+%26+Machine+Learning;Developing+real-world+projects;Strengthening+Cybersecurity+skills;Growing+as+a+Computer+Science+student)" alt="Focus Areas" />
+
+\</div>
 
 ---
 
-## 🛠️ Technical Skills & Tech Stack
+## 🛠️ Tech Stack
 
 ### 💻 Programming Languages
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,html,css,js" />
-</p>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,python,java,html,css,js](https://skillicons.dev/icons?i=c,cpp,python,java,html,css,js)" />
+\</p>
 
 ### 📊 Data Science & Machine Learning
 
-<p align="left">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
-</p>
-
-### 🌐 Web Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,express" />
-</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=numpy,pandas,sklearn,matplotlib](https://skillicons.dev/icons?i=numpy,pandas,sklearn,matplotlib)" />
+\</p>
 
 ### 🗄️ Databases
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb](https://skillicons.dev/icons?i=mysql,mongodb)" />
+\</p>
 
-### ⚙️ Development Tools
+### ⚙️ Tools & Technologies
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" />
-</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,nodejs,express](https://skillicons.dev/icons?i=git,github,vscode,nodejs,express)" />
+\</p>
 
-### 🔐 Cybersecurity
+### 🔄 Skills in Focus
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Google%20Cybersecurity-4285F4?style=for-the-badge&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ethical%20Hacking-Currently%20Learning-red?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Network%20Security-Exploring-blue?style=for-the-badge" />
-</p>
+\<div align="center">
 
----
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=900&color=00C9A7&center=true&vCenter=true&width=700&lines=Python+%7C+C+%7C+C%2B%2B+%7C+Java;HTML+%7C+CSS+%7C+JavaScript;MySQL+%7C+MongoDB;NumPy+%7C+Pandas+%7C+Scikit-learn;Machine+Learning+%7C+Data+Science](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=18\&pause=900\&color=00C9A7\&center=true\&vCenter=true\&width=700\&lines=Python+%7C+C+%7C+C%2B%2B+%7C+Java;HTML+%7C+CSS+%7C+JavaScript;MySQL+%7C+MongoDB;NumPy+%7C+Pandas+%7C+Scikit-learn;Machine+Learning+%7C+Data+Science)" alt="Skills Animation" />
 
-## 🎯 Areas of Interest
-
-- Artificial Intelligence (AI)
-- Machine Learning (ML)
-- Data Science
-- Software Engineering
-- Ethical Hacking
-- Cybersecurity
-- Network Security
-
----
-
-## 🌱 Currently Learning
-
-- Machine Learning and Data Science
-- Google Cybersecurity Professional Certificate
-- Web Application Development
-- Cybersecurity Fundamentals
+\</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-- 🩸 **BloodCare** – Blood donation and blood request management application.
-- 🤖 **Machine Learning Projects** – Exploring classification algorithms and predictive models.
-- 💻 **Banking System** – Console-based banking application using C++.
-- 🐍 **Salary Management System** – A
+| Project                      | Description                                                                            |
+| ---------------------------- | -------------------------------------------------------------------------------------- |
+| 🩸 BloodCare                 | Blood donation and request management application using Node.js, Express, and MongoDB. |
+| 🤖 Machine Learning Projects | Classification projects using Decision Trees, Naive Bayes, and Scikit-learn.           |
+| 🏦 Banking Management System | Console-based banking management application developed using C++.                      |
+| 💰 Salary Management System  | Python project for managing salary-related information.                                |
+| 🌐 Personal Portfolio        | Professional portfolio showcasing my skills, projects, and learning journey.           |
 
-## 🤝 Connect With Me
-
-[🐙 GitHub](https://github.com/Javed-Soomro) • [💼 LinkedIn](https://www.linkedin.com/in/javed-ali-66234037b/) • [📧 Gmail](mailto:YOUR_EMAIL@gmail.com)
+Explore more projects on my [GitHub profile](https://github.com/Javed-Soomro).
 
 ---
 
-⭐ **Always learning, building, and growing in the world of technology.**
+## 🎓 Education & Certifications
 
+- **Bachelor of Science in Computer Science** — Sukkur IBA University.
+- **Google Cybersecurity Professional Certificate** — Currently enrolled through Coursera.
 
+---
 
+## 📫 Connect With Me
 
-## 📊 GitHub Statistics
+\<p align="left">
+&#x20; \<a href="[https://github.com/Javed-Soomro](https://github.com/Javed-Soomro)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/javed-ali-66234037b/](https://www.linkedin.com/in/javed-ali-66234037b/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Javed-Soomro&show_icons=true&theme=tokyonight)
+---
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Javed-Soomro&theme=tokyonight)
+\<div align="center">
 
+⭐ **Thanks for visiting my profile!**
+
+*Keep learning, keep building, and keep growing.* 🚀
+
+\</div>
